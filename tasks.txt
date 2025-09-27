@@ -1,0 +1,8 @@
+1;Running
+2;Gym
+3;Reading
+4;Learning
+5;Ski jumping
+6;Football
+7;Learning java
+8;Learning bash
